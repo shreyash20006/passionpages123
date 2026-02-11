@@ -1,0 +1,7 @@
+{
+  "name": "Passion Pages - Pharmacy College Portal",
+  "description": "A comprehensive, responsive educational portal for a pharmacy college featuring course management, study materials, academic schedules, and AI-powered academic assistance.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
